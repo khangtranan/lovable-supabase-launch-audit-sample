@@ -1,0 +1,273 @@
+Preparing worktree (detached HEAD 3184973)
+== BEFORE (commit 3184973)
+◇ injected env (2) from ../app/.env.local
+
+Running 17 tests using 1 worker
+
+[WebServer] Browserslist: browsers data (caniuse-lite) is 26 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+◇ injected env (0) from ../app/.env.local
+  ✓   1 [chromium] › tests/01-auth.spec.ts:5:3 › Auth › T01 visitor opening / is sent to /auth (3.2s)
+  ✓   2 [chromium] › tests/01-auth.spec.ts:11:3 › Auth › T02 new user can register and lands on the dashboard greeted by name (6.2s)
+  ✓   3 [chromium] › tests/01-auth.spec.ts:25:3 › Auth › T03 register with an empty field shows "Missing Information" (5.0s)
+  ✓   4 [chromium] › tests/01-auth.spec.ts:36:3 › Auth › T04 wrong password is rejected with a clear error (4.5s)
+  ✓   5 [chromium] › tests/01-auth.spec.ts:46:3 › Auth › T05 sign out ends the session; / is protected again (5.4s)
+  ✘   6 [chromium] › tests/02-tools.spec.ts:5:3 › Tools (core CRUD) › T06 Quick Add: new tool appears in the list without reloading (13.8s)
+◇ injected env (0) from ../app/.env.local
+  ✓   7 [chromium] › tests/02-tools.spec.ts:19:3 › Tools (core CRUD) › T07 added tool is saved (visible after reload, tags kept) (5.6s)
+  ✓   8 [chromium] › tests/02-tools.spec.ts:35:3 › Tools (core CRUD) › T08 search filters by name and by tag (4.6s)
+  ✓   9 [chromium] › tests/02-tools.spec.ts:48:3 › Tools (core CRUD) › T09 category filter shows only that category (4.5s)
+  ✘  10 [chromium] › tests/02-tools.spec.ts:60:3 › Tools (core CRUD) › T10 pin: tool moves to "Pinned Tools" right away (13.3s)
+◇ injected env (0) from ../app/.env.local
+  ✘  11 [chromium] › tests/02-tools.spec.ts:71:3 › Tools (core CRUD) › T11 edit: new name shows on the card after saving (13.8s)
+◇ injected env (0) from ../app/.env.local
+  ✘  12 [chromium] › tests/02-tools.spec.ts:85:3 › Tools (core CRUD) › T12 delete: card disappears after confirming (12.8s)
+◇ injected env (0) from ../app/.env.local
+  ✓  13 [chromium] › tests/03-access.spec.ts:6:3 › Access control (RLS) — verified, not just scanned › T13 user B cannot read, change or delete user A's tools; anonymous sees nothing (1.3s)
+  ✓  14 [chromium] › tests/03-access.spec.ts:27:3 › Access control (RLS) — verified, not just scanned › T14 user B cannot create a tool owned by user A (492ms)
+  ✘  15 [chromium] › tests/04-account.spec.ts:5:3 › Account settings › T15 "Delete Account" either deletes the account, or fails without losing data (5.8s)
+◇ injected env (0) from ../app/.env.local
+  ✘  16 [chromium] › tests/04-account.spec.ts:30:3 › Account settings › T16 changing password asks for the current password (12.5s)
+  ✓  17 [chromium] › tests/04-account.spec.ts:50:3 › Fix regression guard › T17 delete_my_account: anonymous call is refused; one user cannot affect another (1.4s)
+
+
+  1) [chromium] › tests/02-tools.spec.ts:5:3 › Tools (core CRUD) › T06 Quick Add: new tool appears in the list without reloading 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.group').filter({ has: locator('span.truncate:text-is("Figma 1797006691447")') }).first()
+    Expected: visible
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('.group').filter({ has: locator('span.truncate:text-is("Figma 1797006691447")') }).first() with timeout 8000ms
+      - waiting for locator('.group').filter({ has: locator('span.truncate:text-is("Figma 1797006691447")') }).first()
+
+
+      14 |     await expect(page.getByText('Success!', { exact: true })).toBeVisible();
+      15 |     // What the user expects: the tool is visible right away.
+    > 16 |     await expect(card(page, name).first()).toBeVisible();
+         |                                            ^
+      17 |   });
+      18 |
+      19 |   test('T07 added tool is saved (visible after reload, tags kept)', async ({ page }) => {
+        at ./e2e/tests/02-tools.spec.ts:16:44
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-bfed6--the-list-without-reloading-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-bfed6--the-list-without-reloading-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-before/02-tools-Tools-core-CRUD-T-bfed6--the-list-without-reloading-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-bfed6--the-list-without-reloading-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-before/02-tools-Tools-core-CRUD-T-bfed6--the-list-without-reloading-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests/02-tools.spec.ts:60:3 › Tools (core CRUD) › T10 pin: tool moves to "Pinned Tools" right away 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Pinned Tools' })
+    Expected: visible
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Pinned Tools' }) with timeout 8000ms
+      - waiting for getByRole('heading', { name: 'Pinned Tools' })
+
+
+      66 |     await c.locator('button:has(svg.lucide-pin)').click();
+      67 |     await expect(page.getByText('Success', { exact: true })).toBeVisible();
+    > 68 |     await expect(page.getByRole('heading', { name: 'Pinned Tools' })).toBeVisible();
+         |                                                                       ^
+      69 |   });
+      70 |
+      71 |   test('T11 edit: new name shows on the card after saving', async ({ page }) => {
+        at ./e2e/tests/02-tools.spec.ts:68:71
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-ae869--to-Pinned-Tools-right-away-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-ae869--to-Pinned-Tools-right-away-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-before/02-tools-Tools-core-CRUD-T-ae869--to-Pinned-Tools-right-away-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-ae869--to-Pinned-Tools-right-away-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-before/02-tools-Tools-core-CRUD-T-ae869--to-Pinned-Tools-right-away-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › tests/02-tools.spec.ts:71:3 › Tools (core CRUD) › T11 edit: new name shows on the card after saving 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.group').filter({ has: locator('span.truncate:text-is("New Name")') }).first()
+    Expected: visible
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('.group').filter({ has: locator('span.truncate:text-is("New Name")') }).first() with timeout 8000ms
+      - waiting for locator('.group').filter({ has: locator('span.truncate:text-is("New Name")') }).first()
+
+
+      79 |     await page.getByRole('button', { name: 'Update Tool' }).click();
+      80 |     await expect(page.getByText('Tool updated successfully').first()).toBeVisible();
+    > 81 |     await expect(card(page, 'New Name').first()).toBeVisible();
+         |                                                  ^
+      82 |     await expect(card(page, 'Old Name')).toHaveCount(0);
+      83 |   });
+      84 |
+        at ./e2e/tests/02-tools.spec.ts:81:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-20207-ws-on-the-card-after-saving-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-20207-ws-on-the-card-after-saving-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-before/02-tools-Tools-core-CRUD-T-20207-ws-on-the-card-after-saving-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-20207-ws-on-the-card-after-saving-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-before/02-tools-Tools-core-CRUD-T-20207-ws-on-the-card-after-saving-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › tests/02-tools.spec.ts:85:3 › Tools (core CRUD) › T12 delete: card disappears after confirming 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.group').filter({ has: locator('span.truncate:text-is("Delete Me")') })
+    Expected: 0
+    Received: 2
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.group').filter({ has: locator('span.truncate:text-is("Delete Me")') }) with timeout 8000ms
+      - waiting for locator('.group').filter({ has: locator('span.truncate:text-is("Delete Me")') })
+        20 × locator resolved to 2 elements
+           - unexpected value "2"
+
+
+      92 |     await c.locator('button:has(svg.lucide-trash-2), button:has(svg.lucide-trash2)').click();
+      93 |     await expect(page.getByText('Deleted', { exact: true })).toBeVisible();
+    > 94 |     await expect(card(page, 'Delete Me')).toHaveCount(0);
+         |                                           ^
+      95 |   });
+      96 | });
+      97 |
+        at ./e2e/tests/02-tools.spec.ts:94:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-d5cec-disappears-after-confirming-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-d5cec-disappears-after-confirming-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-before/02-tools-Tools-core-CRUD-T-d5cec-disappears-after-confirming-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-before/02-tools-Tools-core-CRUD-T-d5cec-disappears-after-confirming-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-before/02-tools-Tools-core-CRUD-T-d5cec-disappears-after-confirming-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › tests/04-account.spec.ts:5:3 › Account settings › T15 "Delete Account" either deletes the account, or fails without losing data 
+
+    Error: deletion "failed" but the user's tools were already wiped
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      24 |       // Told "failed": nothing should have been deleted.
+      25 |       expect(accountStillExists).toBe(true);
+    > 26 |       expect(tools?.length, 'deletion "failed" but the user\'s tools were already wiped').toBe(1);
+         |                                                                                           ^
+      27 |     }
+      28 |   });
+      29 |
+        at ./e2e/tests/04-account.spec.ts:26:91
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-before/04-account-Account-setting-1f10f-r-fails-without-losing-data-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results-before/04-account-Account-setting-1f10f-r-fails-without-losing-data-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-before/04-account-Account-setting-1f10f-r-fails-without-losing-data-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-before/04-account-Account-setting-1f10f-r-fails-without-losing-data-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-before/04-account-Account-setting-1f10f-r-fails-without-losing-data-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5 failed
+    [chromium] › tests/02-tools.spec.ts:5:3 › Tools (core CRUD) › T06 Quick Add: new tool appears in the list without reloading 
+    [chromium] › tests/02-tools.spec.ts:60:3 › Tools (core CRUD) › T10 pin: tool moves to "Pinned Tools" right away 
+    [chromium] › tests/02-tools.spec.ts:71:3 › Tools (core CRUD) › T11 edit: new name shows on the card after saving 
+    [chromium] › tests/02-tools.spec.ts:85:3 › Tools (core CRUD) › T12 delete: card disappears after confirming 
+    [chromium] › tests/04-account.spec.ts:5:3 › Account settings › T15 "Delete Account" either deletes the account, or fails without losing data 
+  12 passed (2.0m)
+== AFTER (commit 8602da4)
+◇ injected env (2) from ../app/.env.local
+
+Running 17 tests using 1 worker
+
+[WebServer] Browserslist: browsers data (caniuse-lite) is 26 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+◇ injected env (0) from ../app/.env.local
+  ✓   1 [chromium] › tests/01-auth.spec.ts:5:3 › Auth › T01 visitor opening / is sent to /auth (1.5s)
+  ✓   2 [chromium] › tests/01-auth.spec.ts:11:3 › Auth › T02 new user can register and lands on the dashboard greeted by name (5.7s)
+  ✓   3 [chromium] › tests/01-auth.spec.ts:25:3 › Auth › T03 register with an empty field shows "Missing Information" (5.1s)
+  ✓   4 [chromium] › tests/01-auth.spec.ts:36:3 › Auth › T04 wrong password is rejected with a clear error (4.4s)
+  ✓   5 [chromium] › tests/01-auth.spec.ts:46:3 › Auth › T05 sign out ends the session; / is protected again (5.8s)
+  ✓   6 [chromium] › tests/02-tools.spec.ts:5:3 › Tools (core CRUD) › T06 Quick Add: new tool appears in the list without reloading (5.1s)
+  ✓   7 [chromium] › tests/02-tools.spec.ts:19:3 › Tools (core CRUD) › T07 added tool is saved (visible after reload, tags kept) (5.3s)
+  ✓   8 [chromium] › tests/02-tools.spec.ts:35:3 › Tools (core CRUD) › T08 search filters by name and by tag (4.5s)
+  ✓   9 [chromium] › tests/02-tools.spec.ts:48:3 › Tools (core CRUD) › T09 category filter shows only that category (4.3s)
+  ✓  10 [chromium] › tests/02-tools.spec.ts:60:3 › Tools (core CRUD) › T10 pin: tool moves to "Pinned Tools" right away (4.9s)
+  ✓  11 [chromium] › tests/02-tools.spec.ts:71:3 › Tools (core CRUD) › T11 edit: new name shows on the card after saving (5.1s)
+  ✓  12 [chromium] › tests/02-tools.spec.ts:85:3 › Tools (core CRUD) › T12 delete: card disappears after confirming (4.8s)
+  ✓  13 [chromium] › tests/03-access.spec.ts:6:3 › Access control (RLS) — verified, not just scanned › T13 user B cannot read, change or delete user A's tools; anonymous sees nothing (1.3s)
+  ✓  14 [chromium] › tests/03-access.spec.ts:27:3 › Access control (RLS) — verified, not just scanned › T14 user B cannot create a tool owned by user A (507ms)
+  ✓  15 [chromium] › tests/04-account.spec.ts:5:3 › Account settings › T15 "Delete Account" either deletes the account, or fails without losing data (5.4s)
+  ✘  16 [chromium] › tests/04-account.spec.ts:30:3 › Account settings › T16 changing password asks for the current password (12.5s)
+  ✓  17 [chromium] › tests/04-account.spec.ts:50:3 › Fix regression guard › T17 delete_my_account: anonymous call is refused; one user cannot affect another (2.6s)
+
+  17 passed (1.3m)
+before  {"T01":"pass","T02":"pass","T03":"pass","T04":"pass","T05":"pass","T06":"FAIL","T07":"pass","T08":"pass","T09":"pass","T10":"FAIL","T11":"FAIL","T12":"FAIL","T13":"pass","T14":"pass","T15":"FAIL","T16":"pass","T17":"pass"}
+after   {"T01":"pass","T02":"pass","T03":"pass","T04":"pass","T05":"pass","T06":"pass","T07":"pass","T08":"pass","T09":"pass","T10":"pass","T11":"pass","T12":"pass","T13":"pass","T14":"pass","T15":"pass","T16":"pass","T17":"pass"}

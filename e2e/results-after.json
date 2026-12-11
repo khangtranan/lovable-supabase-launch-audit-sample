@@ -1,0 +1,835 @@
+{
+  "config": {
+    "argv": [
+      "/opt/homebrew/Cellar/node/26.14.0_2/bin/node",
+      "./e2e/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "./e2e/playwright.config.ts",
+    "rootDir": "./e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "./e2e/test-results-after",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "./e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "./e2e/test-results-after",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "./e2e/tests",
+        "snapshotDir": "./e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:8080",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "viewport": {
+            "width": 1366,
+            "height": 860
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "report-html-after"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results-after.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run dev -- --port 8080 --strictPort",
+      "cwd": "./app",
+      "url": "http://localhost:8080",
+      "reuseExistingServer": false,
+      "timeout": 60000
+    }
+  },
+  "suites": [
+    {
+      "title": "01-auth.spec.ts",
+      "file": "01-auth.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Auth",
+          "file": "01-auth.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "T01 visitor opening / is sent to /auth",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1485,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:32:59.993Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "791b3c4e0869e77b2651-eee5ea87b58775faccca",
+              "file": "01-auth.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "T02 new user can register and lands on the dashboard greeted by name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5720,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:01.590Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "791b3c4e0869e77b2651-b3ad2ff866bb59485477",
+              "file": "01-auth.spec.ts",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "T03 register with an empty field shows \"Missing Information\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5137,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:07.311Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "791b3c4e0869e77b2651-2d2c2a486bf1c7a14626",
+              "file": "01-auth.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "T04 wrong password is rejected with a clear error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4408,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:12.450Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "791b3c4e0869e77b2651-1737c7e3d0b3462a1fea",
+              "file": "01-auth.spec.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "T05 sign out ends the session; / is protected again",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5751,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:16.861Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "791b3c4e0869e77b2651-331aaa8531f9ad98c557",
+              "file": "01-auth.spec.ts",
+              "line": 46,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-tools.spec.ts",
+      "file": "02-tools.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Tools (core CRUD)",
+          "file": "02-tools.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "T06 Quick Add: new tool appears in the list without reloading",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5144,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:22.617Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-124584693ff1c959162a",
+              "file": "02-tools.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "T07 added tool is saved (visible after reload, tags kept)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5281,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:27.763Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-a89daa8854688d99d07e",
+              "file": "02-tools.spec.ts",
+              "line": 19,
+              "column": 3
+            },
+            {
+              "title": "T08 search filters by name and by tag",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4514,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:33.046Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-efeb36bb7717242715e3",
+              "file": "02-tools.spec.ts",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "T09 category filter shows only that category",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4322,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:37.562Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-5b950f11c6240c22f359",
+              "file": "02-tools.spec.ts",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "T10 pin: tool moves to \"Pinned Tools\" right away",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4903,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:41.886Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-e919067a923514387745",
+              "file": "02-tools.spec.ts",
+              "line": 60,
+              "column": 3
+            },
+            {
+              "title": "T11 edit: new name shows on the card after saving",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5086,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:46.790Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-b43702bb10cfc0c8a91c",
+              "file": "02-tools.spec.ts",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "T12 delete: card disappears after confirming",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4843,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:51.878Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2a7d4a46f5e0fb538fcb-8568d244d1bfa5e07050",
+              "file": "02-tools.spec.ts",
+              "line": 85,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-access.spec.ts",
+      "file": "03-access.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Access control (RLS) — verified, not just scanned",
+          "file": "03-access.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "T13 user B cannot read, change or delete user A's tools; anonymous sees nothing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1276,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:56.724Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "97cc7a028fb6d75cd88b-124919195f213b7088ea",
+              "file": "03-access.spec.ts",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "T14 user B cannot create a tool owned by user A",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 507,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:58.002Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "97cc7a028fb6d75cd88b-d33c3b83de5cd208d426",
+              "file": "03-access.spec.ts",
+              "line": 27,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04-account.spec.ts",
+      "file": "04-account.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Account settings",
+          "file": "04-account.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "T15 \"Delete Account\" either deletes the account, or fails without losing data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5387,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:33:58.513Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "59a23b63f47f4ecf6eba-daa73ccaab2bf73b9a7c",
+              "file": "04-account.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "T16 changing password asks for the current password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "BUG-03 open: password change does not re-check the current password",
+                      "location": {
+                        "file": "./e2e/tests/04-account.spec.ts",
+                        "line": 33,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 12479,
+                      "error": {
+                        "message": "Error: no current-password field is shown\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#currentPassword')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - no current-password field is shown locator('#currentPassword') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#currentPassword')\u001b[22m\n",
+                        "stack": "Error: no current-password field is shown\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#currentPassword')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - no current-password field is shown locator('#currentPassword') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#currentPassword')\u001b[22m\n\n    at ./e2e/tests/04-account.spec.ts:39:65",
+                        "location": {
+                          "file": "./e2e/tests/04-account.spec.ts",
+                          "column": 65,
+                          "line": 39
+                        },
+                        "snippet": "  37 |     // A stolen/unattended session should not be enough to take over the account.\n  38 |     const current = page.locator('#currentPassword');\n> 39 |     await expect(current, 'no current-password field is shown').toBeVisible();\n     |                                                                 ^\n  40 |     await page.locator('#newPassword').fill('Brand-new-pass-1');\n  41 |     await page.locator('#confirmPassword').fill('Brand-new-pass-1');\n  42 |     await current.fill('definitely-wrong');"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "./e2e/tests/04-account.spec.ts",
+                            "column": 65,
+                            "line": 39
+                          },
+                          "message": "Error: no current-password field is shown\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#currentPassword')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - no current-password field is shown locator('#currentPassword') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#currentPassword')\u001b[22m\n\n\n  37 |     // A stolen/unattended session should not be enough to take over the account.\n  38 |     const current = page.locator('#currentPassword');\n> 39 |     await expect(current, 'no current-password field is shown').toBeVisible();\n     |                                                                 ^\n  40 |     await page.locator('#newPassword').fill('Brand-new-pass-1');\n  41 |     await page.locator('#confirmPassword').fill('Brand-new-pass-1');\n  42 |     await current.fill('definitely-wrong');\n    at ./e2e/tests/04-account.spec.ts:39:65"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:34:03.902Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "BUG-03 open: password change does not re-check the current password",
+                          "location": {
+                            "file": "./e2e/tests/04-account.spec.ts",
+                            "line": 33,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "./e2e/test-results-after/04-account-Account-setting-7b336-ks-for-the-current-password-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "./e2e/tests/04-account.spec.ts",
+                        "column": 65,
+                        "line": 39
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "59a23b63f47f4ecf6eba-e980b65bbfbc81ef1424",
+              "file": "04-account.spec.ts",
+              "line": 30,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Fix regression guard",
+          "file": "04-account.spec.ts",
+          "line": 49,
+          "column": 6,
+          "specs": [
+            {
+              "title": "T17 delete_my_account: anonymous call is refused; one user cannot affect another",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2582,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T16:34:16.384Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "59a23b63f47f4ecf6eba-985fbf0e443d845a358e",
+              "file": "04-account.spec.ts",
+              "line": 50,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T16:32:59.391Z",
+    "duration": 79614.489,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.local
+.DS_Store
+app-before/
+e2e/test-results*/
+e2e/report-html*/
+e2e/playwright-report/
+
+# private working notes (not part of the public sample)
+gig/GIG.md
+gig/fields.json
