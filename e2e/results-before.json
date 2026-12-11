@@ -147,12 +147,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3249,
+                      "duration": 2865,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:02.376Z",
+                      "startTime": "2026-12-11T16:48:24.735Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -181,12 +181,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6162,
+                      "duration": 6802,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:05.869Z",
+                      "startTime": "2026-12-11T16:48:27.721Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -215,12 +215,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5020,
+                      "duration": 4707,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:12.034Z",
+                      "startTime": "2026-12-11T16:48:34.524Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -249,12 +249,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4484,
+                      "duration": 4329,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:17.056Z",
+                      "startTime": "2026-12-11T16:48:39.233Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -283,12 +283,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5439,
+                      "duration": 5472,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:21.542Z",
+                      "startTime": "2026-12-11T16:48:43.565Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -334,10 +334,10 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 13774,
+                      "duration": 14218,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first()\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first()\u001b[22m\n\n    at ./e2e/tests/02-tools.spec.ts:16:44",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first()\u001b[22m\n\n    at ./e2e/tests/02-tools.spec.ts:16:44",
                         "location": {
                           "file": "./e2e/tests/02-tools.spec.ts",
                           "column": 44,
@@ -352,13 +352,13 @@
                             "column": 44,
                             "line": 16
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797006691447\")') }).first()\u001b[22m\n\n\n  14 |     await expect(page.getByText('Success!', { exact: true })).toBeVisible();\n  15 |     // What the user expects: the tool is visible right away.\n> 16 |     await expect(card(page, name).first()).toBeVisible();\n     |                                            ^\n  17 |   });\n  18 |\n  19 |   test('T07 added tool is saved (visible after reload, tags kept)', async ({ page }) => {\n    at ./e2e/tests/02-tools.spec.ts:16:44"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Figma 1797007733956\")') }).first()\u001b[22m\n\n\n  14 |     await expect(page.getByText('Success!', { exact: true })).toBeVisible();\n  15 |     // What the user expects: the tool is visible right away.\n> 16 |     await expect(card(page, name).first()).toBeVisible();\n     |                                            ^\n  17 |   });\n  18 |\n  19 |   test('T07 added tool is saved (visible after reload, tags kept)', async ({ page }) => {\n    at ./e2e/tests/02-tools.spec.ts:16:44"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:26.986Z",
+                      "startTime": "2026-12-11T16:48:49.042Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -413,12 +413,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5573,
+                      "duration": 5606,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:41.054Z",
+                      "startTime": "2026-12-11T16:49:03.554Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -447,12 +447,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4637,
+                      "duration": 4768,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:46.726Z",
+                      "startTime": "2026-12-11T16:49:09.257Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -481,12 +481,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4531,
+                      "duration": 4830,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:51.365Z",
+                      "startTime": "2026-12-11T16:49:14.026Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -515,7 +515,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 13333,
+                      "duration": 12880,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Pinned Tools' })\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Pinned Tools' }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Pinned Tools' })\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Pinned Tools' })\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Pinned Tools' }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Pinned Tools' })\u001b[22m\n\n    at ./e2e/tests/02-tools.spec.ts:68:71",
@@ -539,7 +539,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:31:55.898Z",
+                      "startTime": "2026-12-11T16:49:18.858Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -594,7 +594,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 13823,
+                      "duration": 14044,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"New Name\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"New Name\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"New Name\")') }).first()\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.group').filter({ has: locator('span.truncate:text-is(\"New Name\")') }).first()\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.group').filter({ has: locator('span.truncate:text-is(\"New Name\")') }).first() with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"New Name\")') }).first()\u001b[22m\n\n    at ./e2e/tests/02-tools.spec.ts:81:50",
@@ -618,7 +618,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:09.531Z",
+                      "startTime": "2026-12-11T16:49:32.026Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -673,7 +673,7 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 12808,
+                      "duration": 13280,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.group').filter({ has: locator('span.truncate:text-is(\"Delete Me\")') })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Delete Me\")') }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Delete Me\")') })\u001b[22m\n\u001b[2m    20 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.group').filter({ has: locator('span.truncate:text-is(\"Delete Me\")') })\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.group').filter({ has: locator('span.truncate:text-is(\"Delete Me\")') }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.group').filter({ has: locator('span.truncate:text-is(\"Delete Me\")') })\u001b[22m\n\u001b[2m    20 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at ./e2e/tests/02-tools.spec.ts:94:43",
@@ -697,7 +697,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:23.788Z",
+                      "startTime": "2026-12-11T16:49:46.485Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -769,12 +769,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1257,
+                      "duration": 1410,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:36.983Z",
+                      "startTime": "2026-12-11T16:50:00.151Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -803,12 +803,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 492,
+                      "duration": 539,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:38.249Z",
+                      "startTime": "2026-12-11T16:50:01.569Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -854,7 +854,7 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5779,
+                      "duration": 5644,
                       "error": {
                         "message": "Error: deletion \"failed\" but the user's tools were already wiped\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m",
                         "stack": "Error: deletion \"failed\" but the user's tools were already wiped\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n    at ./e2e/tests/04-account.spec.ts:26:91",
@@ -878,7 +878,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:38.748Z",
+                      "startTime": "2026-12-11T16:50:02.115Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -943,7 +943,7 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 12500,
+                      "duration": 12264,
                       "error": {
                         "message": "Error: no current-password field is shown\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#currentPassword')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - no current-password field is shown locator('#currentPassword') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#currentPassword')\u001b[22m\n",
                         "stack": "Error: no current-password field is shown\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#currentPassword')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - no current-password field is shown locator('#currentPassword') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#currentPassword')\u001b[22m\n\n    at ./e2e/tests/04-account.spec.ts:39:65",
@@ -967,7 +967,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:44.907Z",
+                      "startTime": "2026-12-11T16:50:08.120Z",
                       "annotations": [
                         {
                           "type": "fail",
@@ -1025,12 +1025,12 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1415,
+                      "duration": 1156,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:32:57.504Z",
+                      "startTime": "2026-12-11T16:50:20.499Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1050,8 +1050,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-11T16:31:01.220Z",
-    "duration": 117726.82400000001,
+    "startTime": "2026-12-11T16:48:23.628Z",
+    "duration": 118054.51,
     "expected": 12,
     "skipped": 0,
     "unexpected": 5,

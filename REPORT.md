@@ -91,7 +91,7 @@ It is not connected to anything; sessions are always persisted.
 
 \* T17 tests the new database function directly. The database is shared by both runs, so it passes on the original code too.
 
-## 5. Changes made (git history in `app/`)
+## 5. Changes made (see `git log -- app`)
 
 1. `setup:` read the Supabase URL and key from `.env.local`, so the app talks to the audit test project and not the author's live one.
 2. `fix(BUG-01):` shared `ToolsProvider`.
