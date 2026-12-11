@@ -73,22 +73,11 @@ const Settings = () => {
   const handleDeleteAccount = async () => {
     setLoading(true);
     try {
-      // First delete user data from our tables
-      const { error: profileError } = await supabase
-        .from('profiles')
-        .delete()
-        .eq('id', user?.id);
-
-      const { error: toolsError } = await supabase
-        .from('tools')
-        .delete()
-        .eq('user_id', user?.id);
-
-      // Then delete the auth user
-      const { error: authError } = await supabase.auth.admin.deleteUser(user?.id || '');
-
-      if (profileError || toolsError || authError) {
-        throw new Error('Failed to delete account');
+      // BUG-02 fix: one server-side call deletes the account and (by cascade) all its
+      // data, or nothing at all. No more client-side deletes before a call that fails.
+      const { error } = await supabase.rpc('delete_my_account');
+      if (error) {
+        throw new Error('Failed to delete account. Your data has not been changed.');
       }
 
       toast({
