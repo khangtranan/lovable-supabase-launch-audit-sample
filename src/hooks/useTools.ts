@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, createContext, useContext } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 
 export interface Category {
@@ -21,7 +21,10 @@ export interface Tool {
   category?: Category;
 }
 
-export const useTools = () => {
+// BUG-01 fix: every component used to call this hook and got its OWN copy of the
+// tools list, so Quick Add / Pin / Edit / Delete never updated the list on screen.
+// The state now lives in one provider and all components share it.
+const useToolsState = () => {
   const [tools, setTools] = useState<Tool[]>([]);
   const [categories, setCategories] = useState<Category[]>([]);
   const [loading, setLoading] = useState(true);
@@ -162,4 +165,18 @@ export const useTools = () => {
     togglePin,
     refetch: fetchTools,
   };
+};
+
+type ToolsContextValue = ReturnType<typeof useToolsState>;
+const ToolsContext = createContext<ToolsContextValue | null>(null);
+
+export const ToolsProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const value = useToolsState();
+  return React.createElement(ToolsContext.Provider, { value }, children);
+};
+
+export const useTools = (): ToolsContextValue => {
+  const ctx = useContext(ToolsContext);
+  if (!ctx) throw new Error('useTools must be used inside <ToolsProvider>');
+  return ctx;
 };
